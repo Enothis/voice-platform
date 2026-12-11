@@ -1,0 +1,145 @@
+{
+ "backup.keep": 10,
+ "backup.path": "C:\\WINDOWS\\system32\\config\\systemprofile\\.xteve\\backup\\",
+ "buffer": "-",
+ "buffer.size.kb": 1024,
+ "buffer.timeout": 500,
+ "cache.images": false,
+ "epgSource": "XEPG",
+ "ffmpeg.options": "-hide_banner -loglevel error -i [URL] -c copy -f mpegts pipe:1",
+ "ffmpeg.path": "",
+ "files": "<REMOVED - set your own>",
+ "files.update": true,
+ "filter": {
+  "0": {
+   "active": true,
+   "caseSensitive": false,
+   "description": "",
+   "exclude": "",
+   "filter": "US Local",
+   "include": "Houston",
+   "name": "Houston News Channels",
+   "type": "group-title"
+  },
+  "1": {
+   "active": true,
+   "caseSensitive": false,
+   "description": "",
+   "exclude": "",
+   "filter": "Sports NFL NCAAF",
+   "include": "",
+   "name": "NFL",
+   "type": "group-title"
+  },
+  "10": {
+   "active": true,
+   "caseSensitive": false,
+   "description": "",
+   "exclude": "",
+   "filter": "Sports NBA NCAAB NCAAW",
+   "include": "",
+   "name": "NBA",
+   "type": "group-title"
+  },
+  "2": {
+   "active": true,
+   "caseSensitive": false,
+   "description": "",
+   "exclude": "",
+   "filter": "My Channels",
+   "include": "",
+   "name": "My Channels",
+   "type": "group-title"
+  },
+  "3": {
+   "active": true,
+   "caseSensitive": false,
+   "description": "",
+   "exclude": "",
+   "filter": "US| FOX \u1d34\u1d30/\u1d3f\u1d2c\u1d42 \u2076\u2070\u1da0\u1d56\u02e2",
+   "include": "",
+   "name": "Option D FOX",
+   "type": "group-title"
+  },
+  "4": {
+   "active": true,
+   "caseSensitive": false,
+   "description": "",
+   "exclude": "",
+   "filter": "US| ABC \u1d34\u1d30/\u1d3f\u1d2c\u1d42 \u2076\u2070\u1da0\u1d56\u02e2",
+   "include": "",
+   "name": "Option D ABC",
+   "type": "group-title"
+  },
+  "5": {
+   "active": true,
+   "caseSensitive": false,
+   "description": "",
+   "exclude": "",
+   "filter": "US| NEWS \u1d34\u1d30/\u1d3f\u1d2c\u1d42 \u2076\u2070\u1da0\u1d56\u02e2",
+   "include": "",
+   "name": "Option D NEWS",
+   "type": "group-title"
+  },
+  "6": {
+   "active": true,
+   "caseSensitive": false,
+   "description": "",
+   "exclude": "",
+   "filter": "US| CBS \u1d34\u1d30/\u1d3f\u1d2c\u1d42 \u2076\u2070\u1da0\u1d56\u02e2",
+   "include": "",
+   "name": "Option D CBS",
+   "type": "group-title"
+  },
+  "7": {
+   "active": true,
+   "caseSensitive": false,
+   "description": "",
+   "exclude": "",
+   "filter": "US| NBC \u1d34\u1d30/\u1d3f\u1d2c\u1d42 \u2076\u2070\u1da0\u1d56\u02e2",
+   "include": "",
+   "name": "Option D NBC",
+   "type": "group-title"
+  },
+  "8": {
+   "active": true,
+   "caseSensitive": false,
+   "description": "",
+   "exclude": "",
+   "filter": "US| SPORT \u1d34\u1d30/\u1d3f\u1d2c\u1d42 \u2076\u2070\u1da0\u1d56\u02e2",
+   "include": "HSN",
+   "name": "HSN",
+   "type": "group-title"
+  },
+  "9": {
+   "active": true,
+   "caseSensitive": false,
+   "description": "",
+   "exclude": "",
+   "filter": "Antenna Guide",
+   "include": "",
+   "name": "Antenna Guide",
+   "type": "group-title"
+  }
+ },
+ "git.branch": "master",
+ "language": "en",
+ "log.entries.ram": 500,
+ "m3u8.adaptive.bandwidth.mbps": 10,
+ "mapping.first.channel": 1000,
+ "port": "34400",
+ "ssdp": true,
+ "temp.path": "C:\\WINDOWS\\TEMP\\xteve\\",
+ "tuner": 1,
+ "udpxy": "",
+ "update": [
+  "0000"
+ ],
+ "user.agent": "xTeVe",
+ "uuid": "2025-10-Y2YC-HQFDAG",
+ "version": "2.1.0",
+ "vlc.options": "-I dummy [URL] --sout #std{mux=ts,access=file,dst=-}",
+ "vlc.path": "",
+ "xepg.replace.missing.images": true,
+ "xteveAutoUpdate": true
+}
